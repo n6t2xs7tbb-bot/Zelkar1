@@ -1,0 +1,17 @@
+module.exports = {
+  PREFIX: '+',
+  CREATOR_ID: '1101440196182032404',
+  COLOR: {
+    DEFAULT:  0x5865F2,
+    SUCCESS:  0x57F287,
+    ERROR:    0xED4245,
+    WARNING:  0xFEE75C,
+    INFO:     0x5865F2,
+    ADMIN:    0xFF0000,
+    MOD:      0xFF8C00,
+    PUBLIC:   0x00B0F4,
+    GIVEAWAY: 0xF47FFF,
+    TICKET:   0x00D166,
+    CREATOR:  0xFF0000,
+  }
+};
